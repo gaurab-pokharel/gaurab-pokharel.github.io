@@ -59,6 +59,27 @@
       "title": "Conference papers",
       "entries": [
         {
+          "title":   "TUPaIR: Tenant Unaware Prediction and Informed Routing for Canvassing Households at Risk for Eviction",
+          "authors": ["Yiran Liu", "Shafkat Farabi", "Gaurab Pokharel", "Alex DiChristofano", "Tasfia Mashiat", "Naren Ramakrishnan", "Patrick J. Fowler", "Sanmay Das"],
+          "equal":   ["Shafkat Farabi", "Gaurab Pokharel"],
+          "venue":   "Proceedings of the AAAI Conference on Artificial Intelligence",
+          "abbr":    "AAAI 2027",
+          "year":    "2027",
+          "extra":   "AI for Social Impact track",
+          "place":   "Montreal, Canada",
+          "status":  "to appear",
+          // PLACEHOLDER: the paper is not online yet, so "Paper" points to
+          // Google Scholar for now. When it is online, replace the address
+          // after "url" with the paper's address. If it gets an arXiv number
+          // or a DOI instead, delete the three "links" lines and add "arxiv"
+          // or "doi" in their place; the site then builds the link itself.
+          "links": [
+            { "label": "Paper", "url": "https://scholar.google.com/citations?user=FSE8mAIAAAAJ" }
+          ],
+          "project": "eviction-prediction"
+        },
+
+        {
           "title":   "Budgeting Discretion: Theory and Evidence on Street-Level Decision-Making",
           "authors": ["Gaurab Pokharel", "Sanmay Das", "Patrick J. Fowler"],
           "venue":   "Advances in Neural Information Processing Systems",

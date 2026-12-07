@@ -49,11 +49,15 @@
   //      One line per person. Add a line for each new co-author, and spell
   //      the name exactly as it is written in papers.json.
   "affiliations": {
-    "Gaurab Pokharel":   "Virginia Tech",
-    "Sanmay Das":        "Virginia Tech",
-    "Shafkat Farabi":    "Virginia Tech",
-    "Patrick J. Fowler": "Washington University in St. Louis",
-    "Diptangshu Sen":    "Georgia Tech",
-    "Juba Ziani":        "Georgia Tech"
+    "Gaurab Pokharel":    "Virginia Tech",
+    "Sanmay Das":         "Virginia Tech",
+    "Shafkat Farabi":     "Virginia Tech",
+    "Patrick J. Fowler":  "Washington University in St. Louis",
+    "Diptangshu Sen":     "Georgia Tech",
+    "Juba Ziani":         "Georgia Tech",
+    "Naren Ramakrishnan": "Virginia Tech",
+    "Alex DiChristofano": "Washington University in St. Louis",
+    "Tasfia Mashiat":     "University of Iowa",
+    // "Yiran Liu":          "Institution",   // add, then delete "// " at the start
   }
 }

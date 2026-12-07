@@ -36,6 +36,15 @@
   // ---- Current projects -----------------------------------------------------
 
   {
+    "id":      "eviction-prediction",
+    "title":   "TUPaIR",
+    "period":  "2026",
+    "status":  "current",
+    "summary": "Ranking rental properties for eviction-prevention canvassing by expected filings per housing unit instead of by risk; at tight budgets this reaches about 48% more future filings per staff-hour.",
+    "tags":    ["Eviction prevention", "Resource allocation", "Tenant-unaware prediction", "Route optimization", "Temporal splits"]
+  },
+
+  {
     "id":      "can-llms-rank",
     "title":   "Can LLMs Rank?",
     "period":  "2026",
@@ -51,15 +60,6 @@
     "status":  "current",
     "summary": "Formalizing discretion as a finite override budget, with a dynamic threshold rule set by the tail-heaviness of potential gains, and evidence that caseworkers ration overrides against real capacity and timing.",
     "tags":    ["Dynamic programming", "Resource allocation", "Discretion", "Invariance", "Heavy tails"]
-  },
-
-  {
-    "id":      "eviction-prediction",
-    "title":   "Eviction Prediction Framework",
-    "period":  "2026",
-    "status":  "current",
-    "summary": "A modular, leakage-free pipeline for eviction-risk modeling, with strict temporal splits and pluggable feature generators as first-class objects.",
-    "tags":    ["Temporal splits", "Feature engineering", "Model evaluation", "Reproducibility"]
   },
 
   // ---- Past projects --------------------------------------------------------
