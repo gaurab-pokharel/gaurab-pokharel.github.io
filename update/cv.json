@@ -31,7 +31,7 @@
    This block sits inside a note, so it never shows on the site. */
 
 {
-  "pdf":     "update/cv.pdf",
+  "pdf":     "update/gaurab_cv.pdf",
   "updated": "December 2026",   // the line under the page title
 
   "sections": [
