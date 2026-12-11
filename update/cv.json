@@ -32,7 +32,7 @@
 
 {
   "pdf":     "update/cv.pdf",
-  "updated": "October 2026",   // the line under the page title
+  "updated": "December 2026",   // the line under the page title
 
   "sections": [
 
@@ -215,7 +215,7 @@
       "entries": [
         {
           "primary":   "Budgeting Discretion: Theory and Evidence on Street-Level Decision-Making",
-          "secondary": "Spotlight paper presentation, NeurIPS 2026 (upcoming)",
+          "secondary": "Spotlight paper presentation, NeurIPS 2026, Atlanta",
           "date":      "December 2026"
         },
 
